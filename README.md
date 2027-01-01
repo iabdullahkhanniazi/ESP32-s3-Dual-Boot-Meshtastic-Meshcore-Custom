@@ -237,5 +237,7 @@ This is a hobby project. It is not made or supported by the Meshtastic or MeshCo
 ## What has been tested
 
 - Installed and used on one board with the OLED, joystick and Ra-02.
+- `install.py` was tested on a Mac, updating that board: both apps started and the settings and messages were kept. Its erase-and-start-fresh option and the Windows and Linux versions have not been tried yet.
+- Building from source with `setup.sh` and `build.sh` was tested on a Mac from a fresh download.
 - The touch screen version worked in the menu and both apps. It has not been tried again since the joystick and the new OLED pages were added.
 - Message delivery between two radios has not been tested yet.
