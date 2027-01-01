@@ -1,0 +1,8 @@
+.DS_Store
+*.log
+# never commit dumps of a board: they hold its private keys
+full-flash*.bin
+nvs*.bin
+backup*/
+.installer/
+__pycache__/

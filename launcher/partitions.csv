@@ -1,0 +1,10 @@
+# Dual boot, 16 MB: startup menu + Meshtastic + MeshCore, separate storage for each
+# Name,   Type, SubType,  Offset,   Size
+nvs,      data, nvs,      0x9000,   0x5000,
+otadata,  data, ota,      0xe000,   0x2000,
+launcher, app,  factory,  0x10000,  0x100000,
+mtastic,  app,  ota_0,    0x110000, 0x600000,
+meshcore, app,  ota_1,    0x710000, 0x400000,
+spiffs,   data, spiffs,   0xB10000, 0x280000,
+mcfs,     data, spiffs,   0xD90000, 0x200000,
+coredump, data, coredump, 0xFF0000, 0x10000,
